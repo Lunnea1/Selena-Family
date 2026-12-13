@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Past Reunions | Family Legacy</title>
+<link href="styles.css" rel="stylesheet"/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@1,700&display=swap">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Coming Soon | Family Continues With You</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        /* ========================================
+           GLOBAL STYLING
+        ======================================== */
+
+        :root {
+            --dark-green: #052f25;
+            --sage-green: #829477;
+            --cream: #f7f6f0;
+            --gold: #b8a477;
+            --text-gray: #69746b;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: var(--cream);
+            color: var(--dark-green);
+            font-family: 'Montserrat', Arial, sans-serif;
+        }
+
+        /* ========================================
+           COMING SOON SECTION
+        ======================================== */
+
+        .coming-soon {
+            min-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 55px 6% 0;
+            overflow: hidden;
+        }
+
+        .top-caption {
+            text-align: center;
+            font-size: 11px;
+            font-weight: 500;
+            letter-spacing: 4px;
+            color: #77877b;
+            line-height: 1.8;
+            text-transform: uppercase;
+            animation: fadeIn 1.5s ease both;
+        }
+
+        .coming-soon-container {
+            max-width: 1200px;
+            width: 100%;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 60px;
+            padding: 60px 0;
+        }
+
+        /* ========================================
+           TEXT CONTENT
+        ======================================== */
+
+        .coming-soon-content {
+            flex: 1;
+            animation: slideIn 1.2s ease both;
+        }
+
+        .construction-label {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 3px;
+            color: #748373;
+            text-transform: uppercase;
+        }
+
+        .construction-label::before {
+            content: "";
+            width: 35px;
+            height: 1px;
+            background: var(--sage-green);
+        }
+
+        .coming-soon-content h1 {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: clamp(48px, 6.5vw, 95px);
+            font-weight: 400;
+            line-height: 1.08;
+            letter-spacing: -2px;
+            margin: 25px 0;
+        }
+
+        .coming-soon-content h1 span {
+            color: var(--sage-green);
+            font-style: italic;
+        }
+
+        .coming-soon-content p {
+            max-width: 440px;
+            font-size: 15px;
+            line-height: 1.9;
+            color: var(--text-gray);
+        }
+
+        .coming-soon-label {
+            display: inline-block;
+            padding: 12px 0;
+            margin-top: 22px;
+            border-bottom: 1px solid var(--gold);
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 5px;
+        }
+
+        /* ========================================
+           FAMILY TREE
+        ======================================== */
+
+        .family-tree {
+            flex: 1;
+            max-width: 530px;
+            width: 100%;
+        }
+
+        .family-tree svg {
+            display: block;
+            width: 100%;
+            height: auto;
+            overflow: visible;
+        }
+
+        .tree-branch {
+            stroke-dasharray: 600;
+            stroke-dashoffset: 600;
+            animation: growBranch 4s ease-out forwards;
+        }
+
+        .tree-leaf {
+            opacity: 0;
+            transform-box: fill-box;
+            transform-origin: center;
+            animation: leafAppear 1.5s ease-out forwards;
+            animation-delay: 2s;
+        }
+
+        .tree-leaf:nth-child(2n) {
+            animation-delay: 2.3s;
+        }
+
+        .tree-leaf:nth-child(3n) {
+            animation-delay: 2.6s;
+        }
+
+        .tree-leaf:nth-child(4n) {
+            animation-delay: 2.9s;
+        }
+
+        .tree-detail {
+            opacity: 0;
+            animation: fadeIn 2s ease forwards;
+            animation-delay: 3s;
+        }
+
+        /* ========================================
+           BOTTOM CAPTION
+        ======================================== */
+
+        .bottom-caption {
+            max-width: 1200px;
+            width: 100%;
+            margin: 0 auto;
+            border-top: 1px solid #d5dcd1;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            padding: 25px 0;
+            font-size: 10px;
+            font-weight: 500;
+            letter-spacing: 2px;
+            line-height: 1.8;
+        }
+
+        /* ========================================
+           FAMILY BANNER
+        ======================================== */
+
+        .family-banner {
+            background: var(--dark-green);
+            color: #ffffff;
+            text-align: center;
+            padding: 45px 20px;
+        }
+
+        .family-banner h2 {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: clamp(25px, 4vw, 38px);
+            font-weight: 400;
+            font-style: italic;
+        }
+
+        .family-banner p {
+            color: #a9bdb0;
+            font-size: 10px;
+            letter-spacing: 4px;
+            margin-top: 15px;
+        }
+
+        /* ========================================
+           RETURN HOME BUTTON
+        ======================================== */
+
+        .home-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 30px;
+            padding: 13px 25px;
+            border: 1px solid var(--dark-green);
+            color: var(--dark-green);
+            text-decoration: none;
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 1.5px;
+            transition: all 0.3s ease;
+        }
+
+        .home-button:hover {
+            background: var(--dark-green);
+            color: #ffffff;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 15px rgba(5, 47, 37, 0.15);
+        }
+
+        .home-button:focus-visible {
+            outline: 3px solid var(--gold);
+            outline-offset: 4px;
+        }
+
+        /* ========================================
+           ANIMATIONS
+        ======================================== */
+
+        @keyframes growBranch {
+            from {
+                stroke-dashoffset: 600;
+            }
+
+            to {
+                stroke-dashoffset: 0;
+            }
+        }
+
+        @keyframes leafAppear {
+            from {
+                opacity: 0;
+                scale: 0.3;
+            }
+
+            to {
+                opacity: 1;
+                scale: 1;
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(25px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* ========================================
+           TABLET RESPONSIVE
+        ======================================== */
+
+        @media (max-width: 900px) {
+
+            .coming-soon-container {
+                gap: 30px;
+            }
+
+            .coming-soon-content h1 {
+                font-size: clamp(42px, 6.5vw, 65px);
+            }
+
+            .family-tree {
+                max-width: 420px;
+            }
+
+        }
+
+        /* ========================================
+           MOBILE RESPONSIVE
+        ======================================== */
+
+        @media (max-width: 650px) {
+
+            .coming-soon {
+                padding: 35px 24px 0;
+                min-height: auto;
+            }
+
+            .top-caption {
+                font-size: 9px;
+                letter-spacing: 2px;
+            }
+
+            .coming-soon-container {
+                flex-direction: column;
+                text-align: center;
+                gap: 30px;
+                padding: 35px 0;
+            }
+
+            .construction-label {
+                justify-content: center;
+                font-size: 10px;
+                letter-spacing: 2px;
+            }
+
+            .coming-soon-content h1 {
+                font-size: clamp(43px, 11vw, 65px);
+                letter-spacing: -1px;
+            }
+
+            .coming-soon-content p {
+                font-size: 13px;
+                margin: 0 auto;
+            }
+
+            .family-tree {
+                max-width: 330px;
+            }
+
+            .bottom-caption {
+                font-size: 8px;
+                letter-spacing: 1px;
+            }
+
+            .family-banner {
+                padding: 35px 15px;
+            }
+
+            .family-banner p {
+                font-size: 9px;
+                letter-spacing: 2px;
+            }
+
+        }
+
+        /* ========================================
+           ACCESSIBILITY
+        ======================================== */
+
+        @media (prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+                animation: none !important;
+                transition: none !important;
+            }
+
+            .tree-branch {
+                stroke-dashoffset: 0;
+            }
+
+            .tree-leaf,
+            .tree-detail {
+                opacity: 1;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- INSERT YOUR EXISTING NAVIGATION BAR HERE -->
+
+
+    <!-- ========================================
+         COMING SOON SECTION
+    ========================================= -->
+<header class="site-header" id="site-header">
+
+    <nav class="nav wrap" aria-label="Main navigation">
+        <!-- Georgia Pine Society Logo -->
+        <a class="brand" href="home.html"
+           aria-label="Georgia Pine Society home">
+            <img
+                src="GPS Logo.jpg"
+                alt="Georgia Pine Society Inc."
+                class="gps-header-logo"
+            >
+        </a>
+        <!-- Mobile Navigation Button -->
+        <button class="menu-toggle"
+                id="menu-toggle"
+                type="button"
+                aria-label="Open navigation"
+                aria-controls="nav-links"
+                aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <!-- Navigation Links -->
+        <div class="nav-links" id="nav-links">
+            <a href="map.html">Stay Connected</a>
+            <a href="reunion.html">Past Reunion</a>
+            <a href="comingSoon.html">Upcoming Reunion</a>
+        </div>
+    </nav>
+</header>
+
+    <main class="coming-soon">
+
+        <div class="top-caption">
+            Rooted in Our Past · Growing Toward Our Future
+        </div>
+
+        <div class="coming-soon-container">
+
+            <!-- LEFT SIDE: TEXT -->
+
+            <div class="coming-soon-content">
+
+                <div class="construction-label">
+                    Under Construction
+                </div>
+
+                <h1>
+                    Coming<br>
+                    Soon<br>
+                </h1>
+
+                <p>
+                    A new branch of our family's story is taking
+                    shape. We're working to bring this experience
+                    to life and continue connecting generations
+                    through our shared history and legacy.
+                </p>
+
+                <div class="coming-soon-label">
+                    COMING SOON
+                </div>
+
+                <br>
+
+                <a href="home.html" class="home-button">
+                    &#8592; RETURN TO HOME
+                </a>
+
+            </div>
+
+
+            <!-- RIGHT SIDE: ANIMATED FAMILY TREE -->
+
+            <div class="family-tree">
+
+                <svg viewBox="0 0 340 360"
+                     xmlns="http://www.w3.org/2000/svg"
+                     role="img"
+                     aria-labelledby="tree-title">
+
+                    <title id="tree-title">
+                        A growing tree symbolizing our family legacy
+                    </title>
+
+                    <!-- Background Circle -->
+
+                    <circle
+                        cx="170"
+                        cy="155"
+                        r="137"
+                        fill="#e9ede3"
+                    />
+
+                    <circle
+                        cx="170"
+                        cy="155"
+                        r="150"
+                        fill="none"
+                        stroke="#c9d2c4"
+                        stroke-dasharray="2 6"
+                    />
+
+
+                    <!-- TREE TRUNK AND BRANCHES -->
+
+                    <g fill="none"
+                       stroke="#355a43"
+                       stroke-linecap="round"
+                       stroke-linejoin="round">
+
+                        <!-- Main Trunk -->
+
+                        <path class="tree-branch"
+                            d="M170 303
+                               C160 258 182 210 170 162
+                               S175 90 170 53"
+                            stroke-width="8"
+                        />
+
+                        <!-- Left and Right Branches -->
+
+                        <path class="tree-branch"
+                            d="M169 244
+                               Q125 211 100 156
+                               T52 106
+
+                               M174 222
+                               Q218 192 235 140
+                               T282 94"
+                            stroke-width="5"
+                        />
+
+                        <!-- Upper Branches -->
+
+                        <path class="tree-branch"
+                            d="M171 180
+                               Q134 146 121 100
+                               L104 65
+
+                               M171 162
+                               Q210 132 213 88
+                               L231 48"
+                            stroke-width="4"
+                        />
+
+                        <!-- Smaller Branches -->
+
+                        <path class="tree-branch"
+                            d="M110 178
+                               Q65 170 45 146
+
+                               M95 145 L94 111
+
+                               M231 152
+                               Q265 154 299 130
+
+                               M246 119 L251 80
+
+                               M126 113 L145 77
+
+                               M212 103 L189 64"
+                            stroke-width="2.5"
+                        />
+
+                        <!-- Roots -->
+
+                        <path class="tree-branch"
+                            d="M170 300
+                               Q133 315 94 320
+
+                               M170 300
+                               Q200 316 249 321
+
+                               M170 303 L151 331
+
+                               M170 303 L190 333"
+                            stroke-width="3"
+                        />
+
+                    </g>
+
+
+                    <!-- DARK GREEN LEAVES -->
+
+                    <g fill="#6f916d">
+
+                        <ellipse class="tree-leaf"
+                            cx="48" cy="97" rx="9" ry="18"
+                            transform="rotate(-45 48 97)"
+                        />
+
+                        <ellipse class="tree-leaf"
+                            cx="101" cy="56" rx="9" ry="19"
+                            transform="rotate(-35 101 56)"
+                        />
+
+                        <ellipse class="tree-leaf"
+                            cx="170" cy="44" rx="9" ry="20"
+                        />
+
+                        <ellipse class="tree-leaf"
+                            cx="235" cy="39" rx="9" ry="18"
+                            transform="rotate(35 235 39)"
+                        />
+
+                        <ellipse class="tree-leaf"
+                            cx="287" cy="85" rx="9" ry="18"
+                            transform="rotate(45 287 85)"
+                        />
+
+                        <ellipse class="tree-leaf"
+                            cx="303" cy="125" rx="8" ry="17"
+                            transform="rotate(60 303 125)"
+                        />
+
+                        <ellipse class="tree-leaf"
+                            cx="38" cy="141" rx="8" ry="17"
+                            transform="rotate(-60 38 141)"
+                        />
+
+                    </g>
+
+
+                    <!-- LIGHT GREEN LEAVES -->
+
+                    <g fill="#9eaf87">
+
+                        <ellipse class="tree-leaf"
+                            cx="92" cy="104" rx="8" ry="16"
+                            transform="rotate(-20 92 104)"
+                        />
+
+                        <ellipse class="tree-leaf"
+                            cx="146" cy="69" rx="8" ry="16"
+                            transform="rotate(25 146 69)"
+                        />
+
+                        <ellipse class="tree-leaf"
+                            cx="189" cy="57" rx="8" ry="16"
+                            transform="rotate(-25 189 57)"
+                        />
+
+                        <ellipse class="tree-leaf"
+                            cx="253" cy="73" rx="8" ry="16"
+                            transform="rotate(25 253 73)"
+                        />
+
+                        <ellipse class="tree-leaf"
+                            cx="68" cy="126" rx="8" ry="15"
+                            transform="rotate(40 68 126)"
+                        />
+
+                        <ellipse class="tree-leaf"
+                            cx="270" cy="143" rx="8" ry="15"
+                            transform="rotate(-35 270 143)"
+                        />
+
+                        <ellipse class="tree-leaf"
+                            cx="131" cy="144" rx="8" ry="15"
+                            transform="rotate(-40 131 144)"
+                        />
+
+                        <ellipse class="tree-leaf"
+                            cx="207" cy="144" rx="8" ry="15"
+                            transform="rotate(40 207 144)"
+                        />
+
+                    </g>
+
+
+                    <!-- GOLD ACCENTS -->
+
+                    <g class="tree-detail" fill="#b8a477">
+
+                        <circle cx="74" cy="81" r="4"/>
+                        <circle cx="135" cy="40" r="4"/>
+                        <circle cx="205" cy="32" r="4"/>
+                        <circle cx="275" cy="54" r="4"/>
+                        <circle cx="310" cy="101" r="4"/>
+                        <circle cx="34" cy="118" r="4"/>
+
+                    </g>
+
+
+                    <!-- TREE CAPTION -->
+
+                    <path
+                        d="M64 337 H276"
+                        stroke="#c5cec0"
+                        stroke-width="1"
+                    />
+
+                    <text
+                        x="170"
+                        y="353"
+                        text-anchor="middle"
+                        font-family="Montserrat, Arial, sans-serif"
+                        font-size="8"
+                        letter-spacing="3"
+                        fill="#718573">
+
+                        ONE FAMILY. MANY BRANCHES.
+
+                    </text>
+
+                </svg>
+
+            </div>
+
+        </div>
+
+
+        <!-- BOTTOM CAPTION -->
+
+        <div class="bottom-caption">
+
+            <span>ESTABLISHED IN LOVE.</span>
+
+            <span>CONNECTED BY LEGACY.</span>
+
+        </div>
+
+    </main>
+
+
+    <!-- ========================================
+         FAMILY BANNER
+    ========================================= -->
+
+    <section class="family-banner">
+
+        <h2>Family Continues With You!</h2>
+
+        <p>OUR ROOTS RUN DEEP.</p>
+
+    </section>
+
+ <footer class="footer"><div class="wrap"><span>FAMILY LEGACY</span><span>Made by Abrianna Johnson @ 2026</span><span>Growing together, generation after generation.</span></div></footer>
+</body>
+<script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const navLinks = document.getElementById("nav-links");
+
+    if (menuToggle && navLinks) {
+        menuToggle.addEventListener("click", function () {
+            const isOpen = navLinks.classList.toggle("is-open");
+
+            menuToggle.setAttribute("aria-expanded", String(isOpen));
+            menuToggle.setAttribute(
+                "aria-label",
+                isOpen ? "Close navigation" : "Open navigation"
+            );
+        });
+    }
+</script>
+</html>

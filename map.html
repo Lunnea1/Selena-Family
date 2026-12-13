@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stay Connected | Family Legacy</title>
+  <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+<header class="site-header" id="site-header">
+    <nav class="nav wrap" aria-label="Main navigation">
+        <!-- Georgia Pine Society Logo -->
+        <a class="brand" href="home.html"
+           aria-label="Georgia Pine Society home">
+            <img
+                src="GPS Logo.jpg"
+                alt="Georgia Pine Society Inc."
+                class="gps-header-logo"
+            >
+        </a>
+        <!-- Mobile Navigation Button -->
+        <button class="menu-toggle"
+                id="menu-toggle"
+                type="button"
+                aria-label="Open navigation"
+                aria-controls="nav-links"
+                aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <!-- Navigation Links -->
+        <div class="nav-links" id="nav-links">
+            <a href="map.html">Stay Connected</a>
+            <a href="reunion.html">Past Reunion</a>
+            <a href="comingSoon.html">Upcoming Reunion</a>
+        </div>
+    </nav>
+</header>
+
+  <main>
+    <section class="family-connect" id="family-connect" aria-labelledby="family-connect-heading">
+      <div class="family-connect__heading">
+        <span class="family-connect__eyebrow">STAY CONNECTED</span>
+        <h2 class="national-board-heading">Our family, connected.</h2>
+        <p>Follow our journey, share your memories, and discover more of our family tree.</p>
+      </div>
+      <div class="family-connect__grid">
+        <a class="family-connect__card family-connect__card--instagram" data-family-link="instagram" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Find our family on Instagram (opens a new tab)">
+          <div class="family-connect__art" aria-hidden="true"><svg viewBox="0 0 120 120" fill="none" class="family-connect__symbol"><rect x="22" y="22" width="76" height="76" rx="24" stroke="currentColor" stroke-width="6"/><circle cx="60" cy="60" r="18" stroke="currentColor" stroke-width="6"/><circle cx="82" cy="39" r="5" fill="currentColor"/></svg></div>
+          <div class="family-connect__card-body"><span class="family-connect__card-label">FOLLOW OUR MOMENTS</span><div class="family-connect__card-title">Instagram <span aria-hidden="true">↗</span></div><p class="family-connect__card-desc">Photos, memories, and the moments that bring us together.</p><span class="family-connect__action">Visit Instagram <span aria-hidden="true">→</span></span></div>
+        </a>
+        <a class="family-connect__card family-connect__card--facebook" data-family-link="facebook" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Connect with our family on Facebook (opens a new tab)">
+          <div class="family-connect__art" aria-hidden="true"><svg viewBox="0 0 120 120" fill="none" class="family-connect__symbol"><path d="M70 104V62h15l3-18H70V34c0-6 3-9 10-9h9V9c-4-1-10-1-14-1-20 0-29 12-29 29v7H33v18h13v42" stroke="currentColor" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div class="family-connect__card-body"><span class="family-connect__card-label">KEEP IN TOUCH</span><div class="family-connect__card-title">Facebook <span aria-hidden="true">↗</span></div><p class="family-connect__card-desc">Stay up to date with family news, gatherings, and stories.</p><span class="family-connect__action">Visit Facebook <span aria-hidden="true">→</span></span></div>
+        </a>
+        <a class="family-connect__card family-connect__card--dna" data-family-link="dna" href="https://www.23andme.com/" target="_blank" rel="noopener noreferrer" aria-label="Learn about DNA ancestry research on 23andMe (opens a new tab)">
+          <div class="family-connect__art" aria-hidden="true"><svg viewBox="0 0 120 120" fill="none" class="family-connect__symbol"><path d="M37 14c53 21 53 71 0 92M83 14C30 35 30 85 83 106M44 23h32M34 40h52M32 60h56M34 80h52M44 97h32" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg></div>
+          <div class="family-connect__card-body"><span class="family-connect__card-label">EXPLORE OUR ROOTS</span><div class="family-connect__card-title">23andMe DNA <span aria-hidden="true">↗</span></div><p class="family-connect__card-desc">Explore your ancestry and possible connections to relatives.</p><span class="family-connect__action">Explore DNA ancestry <span aria-hidden="true">→</span></span></div>
+        </a>
+      </div>
+    </section>
+
+    <!-- National Board directory-->
+<section id="national-board" aria-labelledby="tree-title">
+
+    <video
+        class="tree-video"
+        id="tree-video"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="auto"
+        aria-hidden="true"
+    >
+        <source src="./tree growing.mp4" type="video/mp4">
+    </video>
+
+    <div class="tree-overlay" aria-hidden="true"></div>
+
+    <div class="board-heading">
+
+        <span class="family-connect__eyebrow">
+            OUR LEADERSHIP
+        </span>
+
+        <h2 class="national-board-heading" id="tree-title">
+            Meet the National Board
+        </h2>
+
+        <p class="board-subtitle">
+            Meet the family members helping lead our
+            national board and committees.
+        </p>
+
+    </div>
+
+    <div class="board-grid" id="national-board-grid"></div>
+
+</section>
+
+<!-- Map of the United States with family locations -->
+    <div class="map-container">
+
+  <!-- HEADER -->
+
+  <div class="map-heading">
+
+    <h1>Meet Your State Representatives</h1>
+
+    <p>
+      Select a state to learn more about its representative
+      and how to get involved.
+    </p>
+
+  </div>
+
+
+  <!-- MAP AND REPRESENTATIVE SECTION -->
+
+  <div class="map-layout">
+
+    <!-- INTERACTIVE MAP -->
+
+    <div class="map-card">
+
+      <p class="map-instructions">
+        Select a state • Drag to move • Use + and − to zoom
+      </p>
+
+      <!-- ZOOM BUTTONS -->
+
+      <div class="zoom-controls">
+
+        <button id="zoom-in" type="button" aria-label="Zoom in">
+          +
+        </button>
+
+        <button id="zoom-out" type="button" aria-label="Zoom out">
+          −
+        </button>
+
+        <button id="zoom-reset" type="button" aria-label="Reset map" style="font-size:18px;">
+          ↺
+        </button>
+
+      </div>
+
+      <!-- MAP SVG -->
+
+      <svg
+        id="us-map"
+        viewBox="0 0 960 610"
+        role="img"
+        aria-label="Interactive map of the contiguous United States"
+      >
+
+        <g id="map-layer"></g>
+
+      </svg>
+
+      <div id="map-error" class="map-error" hidden>
+        Unable to load the map. Please refresh the page.
+      </div>
+
+    </div>
+
+
+    <!-- REPRESENTATIVE DETAILS -->
+
+    <div class="rep-card">
+
+      <h2>State Representative</h2>
+
+      <p class="rep-state" id="rep-state">
+        Choose a state on the map
+      </p>
+
+      <div id="rep-details">
+
+        <div class="empty-state">
+          Click any state to see its representative's name,
+          photo, and information.
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  </main>
+  <footer class="footer"><div class="wrap"><span>FAMILY LEGACY</span><span>Made by Abrianna Johnson @ 2026</span><span>Growing together, generation after generation.</span></div></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+  <script src="map.js"></script>
+</body>
+</html>

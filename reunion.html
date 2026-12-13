@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Past Reunions | Family Legacy</title>
+<link href="styles.css" rel="stylesheet"/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@1,700&display=swap">
+
+</head>
+<body>
+<header class="site-header" id="site-header">
+
+    <nav class="nav wrap" aria-label="Main navigation">
+        <!-- Georgia Pine Society Logo -->
+        <a class="brand" href="home.html"
+           aria-label="Georgia Pine Society home">
+            <img
+                src="GPS Logo.jpg"
+                alt="Georgia Pine Society Inc."
+                class="gps-header-logo"
+            >
+        </a>
+        <!-- Mobile Navigation Button -->
+        <button class="menu-toggle"
+                id="menu-toggle"
+                type="button"
+                aria-label="Open navigation"
+                aria-controls="nav-links"
+                aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <!-- Navigation Links -->
+        <div class="nav-links" id="nav-links">
+            <a href="map.html">Stay Connected</a>
+            <a href="reunion.html">Past Reunion</a>
+            <a href="comingSoon.html">Upcoming Reunion</a>
+        </div>
+    </nav>
+</header>
+
+<main class="rv" id="rv-page">
+  <section class="rv-hero">
+    <h1><span class="rv-title-a">Reunion</span><span class="rv-title-b">Archive</span></h1>
+    <p>Celebrating our history. Keeping our family connected.</p>
+    <div class="rv-swoosh"></div>
+  </section>
+  <div class="rv-bar">
+    <div class="rv-jump">
+      <label for="rv-year-select">Jump to year</label>
+      <select id="rv-year-select"><option value="">Select a year</option></select>
+    </div>
+  </div>
+  <div class="rv-grid" id="rv-grid"></div>
+  <div class="rv-more"><div><strong>And the memories keep growing...</strong><span>Check back for future reunions and new additions to our archive!</span></div></div>
+</main>
+
+<footer class="footer"><div class="wrap"><span>FAMILY LEGACY</span><span>Made by Abrianna Johnson @ 2026</span><span>Growing together, generation after generation.</span></div></footer>
+
+<dialog class="rv-dialog" id="rv-modal" aria-labelledby="rv-m-year">
+  <div class="rv-d-head"><h2 id="rv-m-year"></h2><button class="rv-close" aria-label="Close">&times;</button></div>
+<dl class="rv-facts">
+  <div><dt>Location</dt><dd id="rv-m-loc"></dd></div>
+  <div><dt>Date</dt><dd id="rv-m-date"></dd></div>
+  <div><dt>Where we stayed</dt><dd id="rv-m-hotel"></dd></div>
+</dl>
+
+<!-- Multiple Family Award Winners -->
+<section class="rv-awards-section" id="rv-awards-section" hidden>
+  <h3>AWARD WINNERS</h3>
+
+  <div class="rv-awards-grid" id="rv-awards-grid"></div>
+</section>
+
+<!-- Reunion Photos -->
+<div id="rv-m-photos"></div>
+</dialog>
+<dialog class="rv-dialog" id="rv-zoom"><img alt=""></dialog>
+
+<script src="reunion.js"></script>
+</body>
+<script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const navLinks = document.getElementById("nav-links");
+
+    if (menuToggle && navLinks) {
+        menuToggle.addEventListener("click", function () {
+            const isOpen = navLinks.classList.toggle("is-open");
+
+            menuToggle.setAttribute("aria-expanded", String(isOpen));
+            menuToggle.setAttribute(
+                "aria-label",
+                isOpen ? "Close navigation" : "Open navigation"
+            );
+        });
+    }
+</script>
+</html>

@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#006341">
+  <meta name="description" content="Explore family connections, stories, and the places that bring us together.">
+  <title>Family Legacy | Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  
+<header class="site-header" id="site-header">
+    <nav class="nav wrap" aria-label="Main navigation">
+        <!-- Georgia Pine Society Logo -->
+        <a class="brand" href="home.html"
+           aria-label="Georgia Pine Society home">
+            <img
+                src="GPS Logo.jpg"
+                alt="Georgia Pine Society Inc."
+                class="gps-header-logo"
+            >
+        </a>
+        <!-- Mobile Navigation Button -->
+        <button class="menu-toggle"
+                id="menu-toggle"
+                type="button"
+                aria-label="Open navigation"
+                aria-controls="nav-links"
+                aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <!-- Navigation Links -->
+        <div class="nav-links" id="nav-links">
+            <a href="map.html">Stay Connected</a>
+            <a href="reunion.html">Past Reunion</a>
+            <a href="comingSoon.html">Upcoming Reunion</a>
+        </div>
+    </nav>
+</header>
+
+  <main id="top">
+    <!-- Family Tree Background Picture -->
+
+<section class="tree-section"
+         id="tree-story"
+         aria-labelledby="tree-title">
+    <img
+        src="family tree.jpg"
+        class="tree-background-image"
+        alt="Family tree showing our ancestral roots and family locations across the United States"
+        loading="lazy"
+    >
+    <div class="tree-overlay" aria-hidden="true"></div>
+
+    <div class="tree-content wrap">
+        <p class="tree-kicker">
+            <span class="small-diamond" aria-hidden="true">✦</span>
+            OUR ROOTS. OUR FUTURE.
+        </p>
+        <h2 id="tree-title">
+            Family Continues
+            <span>With You!</span>
+        </h2>
+        <p>
+            Every branch has a story.
+            Every generation helps it grow.
+        </p>
+        <a class="tree-link" href="#legacy">
+            Continue the journey
+            <span aria-hidden="true">↗</span>
+        </a>
+    </div>
+    <span class="tree-side-label" aria-hidden="true">
+        A STORY STILL GROWING
+    </span>
+</section>
+
+    <!-- Next section appears naturally as the visitor continues scrolling. -->
+    <section class="legacy-section" id="legacy" aria-labelledby="legacy-title">
+      <div class="wrap legacy-grid">
+        <div class="legacy-intro">
+          <p class="eyebrow"><span class="eyebrow-line"></span> THE STORY GOES ON</p>
+          <h2 id="legacy-title">Our roots run deep.<br><em>Our future grows.</em></h2>
+          <p>Learn about the people, places, and memories connecting our family from one generation to the next.</p>
+          <a class="text-link" href="map.html#usa-locations">Explore our locations <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <div class="feature-grid">
+          <a href="map.html"><article class="feature-card"><span class="feature-icon" aria-hidden="true">01</span><h3>Our Connections</h3><p>Stay connected with our community through social media, connect with your state representatives, and get to know our Board of Directors.</p></article></a>
+          <a href="reunion.html"><article class="feature-card"><span class="feature-icon" aria-hidden="true">02</span><h3>Our History</h3><p>Take a trip down memory lane by exploring our past reunions.</p></article></a>
+          <a href="comingSoon.html"><article class="feature-card"><span class="feature-icon" aria-hidden="true">03</span><h3>Our Future</h3><p>We will see you soon! Learn what's coming up next.</p></article></a>
+        </div>
+      </div>
+    </section>
+
+<section class="contact-strip" id="connect" aria-labelledby="contact-title">
+  <div class="wrap contact-inner">
+    <div>
+      <p class="eyebrow light">STAY CONNECTED</p>
+      <h2 id="contact-title">Not on Our Website Yet?</h2>
+    </div>
+
+    <button type="button" class="contact-button" id="openContact">
+      Fill Out The Form To Be Included <span aria-hidden="true">↗</span>
+    </button>
+  </div>
+
+  <dialog id="contactModal" class="modal" aria-labelledby="modal-title">
+    <button type="button" class="modal-close" id="closeContact" aria-label="Close">✕</button>
+
+    <!-- Form screen -->
+    <div id="formScreen">
+      <h3 id="modal-title">Get In Touch</h3>
+      <form id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="4df63a56-a550-4b8e-9ce9-723f4939a3fd">
+        <label>Name
+          <input type="text" name="name" required>
+        </label>
+        <label>Email
+          <input type="email" name="email" required>
+        </label>
+        <label>Message
+          <textarea name="message" rows="5" required></textarea>
+        </label>
+        <p class="form-error" id="formError" hidden>Something went wrong. Please try again.</p>
+        <button type="submit" id="submitBtn">Submit Form</button>
+      </form>
+    </div>
+
+    <!-- Sent screen -->
+    <div id="sentScreen" hidden>
+      <h3>Sent!</h3>
+      <p>Thanks for reaching out. We'll get back to you soon.</p>
+    </div>
+  </dialog>
+</section>
+
+  </main>
+  <footer class="footer"><div class="wrap"><span>FAMILY LEGACY</span><span>Made by Abrianna Johnson @ 2026</span><span>Growing together, generation after generation.</span></div></footer>
+  <script src="home.js"></script>
+</body>
+</html>
